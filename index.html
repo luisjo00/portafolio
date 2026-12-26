@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Rodríguez: automatización con IA y desarrollo web</title>
+<meta name="description" content="Portafolio de Luis Rodríguez. Dos productos propios en producción, construidos con agentes de IA: un avisador de pagos para comercios y una tienda con entrega automática.">
+<meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="es" href="https://luisjo00.github.io/portafolio/">
+<link rel="alternate" hreflang="en" href="https://luisjo00.github.io/portafolio/?lang=en">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luisjo00.github.io/portafolio/">
+<meta property="og:title" content="Luis Rodríguez: automatización con IA y desarrollo web">
+<meta property="og:description" content="Portafolio de Luis Rodríguez. Dos productos propios en producción, construidos con agentes de IA: un avisador de pagos para comercios y una tienda con entrega automática.">
+<meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://luisjo00.github.io/portafolio/img/portada-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315181d'/%3E%3Cpath d='M10 7v18h13' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fuentes/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido" data-i="saltar">Ir al contenido</a>
+
+<header class="cabeza ancho">
+  <a class="nombre" href="#contenido">Luis Rodríguez</a>
+  <nav aria-label="Secciones" data-i-aria="nav">
+    <a href="#klinklin">KlinKlin</a>
+    <a href="#luhome">LuHome</a>
+    <a href="#otros" data-i="nav_otros">Otros trabajos</a>
+    <a href="#como" data-i="nav_como">Cómo trabajo</a>
+    <a href="#contacto" data-i="nav_contacto">Contacto</a>
+  </nav>
+  <div class="idioma" role="group" aria-label="Idioma" data-i-aria="idioma">
+    <button type="button" data-lang="es" aria-pressed="true" lang="es">Español</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="intro ancho">
+  <h1 data-i="h1">Construyo software con agentes de IA, lo pongo en producción y respondo cuando falla.</h1>
+  <div class="intro-cuerpo">
+    <div class="texto">
+      <p data-i="intro1">Desde 2021 trabajo en campo en telecomunicaciones, en instalaciones y traslados en hogares de Cúcuta, Colombia. No tengo título en sistemas. Aprendí a construir software por mi cuenta, y hoy opero dos productos propios: una app que dice en voz alta los pagos que recibe un comercio, y una tienda en línea que cobra y entrega sola.</p>
+      <p data-i="intro2">Busco trabajo remoto en automatización con IA, desarrollo web o soporte y operaciones técnicas. Tiempo completo, parcial o por contrato.</p>
+    </div>
+    <dl class="datos">
+      <div><dt data-i="d1t">Ubicación</dt><dd data-i="d1">Cúcuta, Colombia (UTC−5)</dd></div>
+      <div><dt data-i="d2t">Español</dt><dd data-i="d2">Nativo</dd></div>
+      <div><dt data-i="d3t">Inglés</dt><dd data-i="d3">Escrito: leo y escribo, no sostengo reuniones habladas</dd></div>
+      <div><dt data-i="d4t">Contacto</dt><dd><a href="mailto:luisrori06@gmail.com">luisrori06@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<article class="caso ancho" id="klinklin">
+  <header class="caso-cabeza">
+    <h2>KlinKlin</h2>
+    <p class="bajada" data-i="kk_bajada">Un celular Android en el mostrador lee el aviso del banco y dice el pago en voz alta. El dueño ve las ventas en un tablero web.</p>
+    <p class="ficha"><span data-i="kk_f1">Proyecto propio, en beta gratuita con pagos reales</span><span data-i="kk_f2">Desde septiembre de 2026</span></p>
+  </header>
+
+  <figure class="toma par">
+    <img src="img/klinklin-hoy-escritorio.webp" width="1600" height="1000" alt="Tablero de KlinKlin: el último pago en letra muy grande, el total del día y la lista de pagos con la palabra «Sonó»." data-i-alt="kk_alt1">
+    <img class="movil" src="img/klinklin-ventas-movil.webp" width="640" height="1385" alt="Pantalla de ventas en un celular, con barras por hora y totales por banco." data-i-alt="kk_alt2">
+    <figcaption data-i="kk_cap1">El tablero real, corriendo en mi computador con datos inventados.</figcaption>
+  </figure>
+
+  <div class="fila">
+    <h3 data-i="t_problema">Problema</h3>
+    <div class="texto">
+      <p data-i="kk_p1">En Colombia mucha gente paga en la tienda con una transferencia desde el celular. Quien atiende tiene que parar, abrir la app del banco y buscar el pago, o confiar en el pantallazo que le muestran. Si el celular del banco lo tiene el dueño, el empleado ni siquiera puede mirar.</p>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_construi">Qué construí</h3>
+    <div class="texto">
+      <ul>
+        <li data-i="kk_c1">La app Android que oye los avisos del banco y los dice con voz clara.</li>
+        <li data-i="kk_c2">El servidor que decide si un aviso es un pago, evita repetidos y guarda cada caso dudoso para revisarlo.</li>
+        <li data-i="kk_c3">El tablero en vivo, con ventas por hora, por banco y un reporte del día que se descarga para Excel.</li>
+        <li data-i="kk_c4">Avisos firmados a otros sistemas: así LuHome, mi tienda en línea, se entera de una transferencia sin que nadie mire el banco.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_hecho">Cómo está hecho</h3>
+    <div>
+      <div class="diagrama" role="group" aria-label="Arquitectura de KlinKlin" data-i-aria="kk_dg">
+        <div class="col">
+          <p class="col-t" data-i="dg_entra">Entra</p>
+          <p class="caja"><b data-i="kk_g1t">Aviso del banco</b><span data-i="kk_g1">Notificación o SMS</span></p>
+          <p class="caja"><b data-i="kk_g2t">App Android</b><span data-i="kk_g2">Kotlin, reintenta si no hay red</span></p>
+        </div>
+        <div class="flecha" aria-hidden="true"></div>
+        <div class="col">
+          <p class="col-t" data-i="dg_procesa">Se procesa</p>
+          <p class="caja fuerte"><b data-i="kk_g3t">Reglas fijas</b><span data-i="kk_g3">Fastify y TypeScript. Una sola función autoriza la voz</span></p>
+          <p class="caja"><b>PostgreSQL</b><span data-i="kk_g4">Prisma, 16 migraciones</span></p>
+        </div>
+        <div class="flecha" aria-hidden="true"></div>
+        <div class="col">
+          <p class="col-t" data-i="dg_sale">Sale</p>
+          <p class="caja"><b data-i="kk_g5t">Voz en el mostrador</b><span data-i="kk_g5">«Cincuenta mil pesos»</span></p>
+          <p class="caja"><b data-i="kk_g6t">Tablero en vivo</b><span data-i="kk_g6">React y WebSocket</span></p>
+          <p class="caja"><b data-i="kk_g7t">Otros sistemas</b><span data-i="kk_g7">Webhooks firmados</span></p>
+        </div>
+        <p class="base" data-i="kk_g8">Un vigilante revisa cada minuto el servidor, la base y los celulares, y me escribe por Telegram al caer y al volver.</p>
+      </div>
+      <div class="texto">
+        <p data-i="kk_h1">Aquí la IA no decide nada. Si el parlante anunciara un pago que no existió, el comercio entregaría mercancía gratis. Por eso solo suena lo que reconoce una regla escrita y probada, y el resto queda en silencio, por revisar.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_evidencia">Evidencia</h3>
+    <div>
+      <table>
+        <tbody>
+          <tr><th scope="row">736</th><td data-i="kk_e1">pruebas del servidor en verde en GitHub Actions el 25 de diciembre de 2026, además de las del tablero, la app Android y los guiones</td></tr>
+          <tr><th scope="row">46</th><td data-i="kk_e2">avisos de ejemplo para probar las reglas, reales anonimizados o inventados; 31 son trampas que no deben sonar</td></tr>
+          <tr><th scope="row">113</th><td data-i="kk_e3">commits desde el 6 de septiembre de 2026</td></tr>
+          <tr><th scope="row" data-i="kk_n4">24 dic 2026</th><td data-i="kk_e4">última restauración de prueba de una copia de la base: coincidió con producción</td></tr>
+        </tbody>
+      </table>
+      <figure class="toma">
+        <picture><source media="(max-width: 560px)" srcset="img/klinklin-reporte-movil.webp" width="640" height="1385"><img src="img/klinklin-reporte-escritorio.webp" width="1600" height="1000" loading="lazy" alt="Reporte del día con el total, la comparación con otros días y los pagos por banco." data-i-alt="kk_alt3"></picture>
+        <figcaption data-i="kk_cap2">Reporte del día, con datos inventados.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_fallo">Un fallo y su arreglo</h3>
+    <div>
+      <div class="texto">
+        <p data-i="kk_x1">Había varias pantallas que decían si el celular del mostrador estaba oyendo, y cada una lo calculaba con sus propios límites. El tablero usaba además el reloj del computador de la caja: si estaba mal puesto, pintaba en rojo un celular que funcionaba bien.</p>
+        <p data-i="kk_x2">Llevé esa decisión a un solo archivo del servidor, y el tablero ahora solo la muestra. También puse las pruebas a correr solas en cada cambio, porque no tenerlas así fue lo que dejó pasar el error.</p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="caso ancho" id="luhome">
+  <header class="caso-cabeza">
+    <h2>LuHome Stream</h2>
+    <p class="bajada" data-i="lh_bajada">Tienda en línea de productos digitales con cobro y entrega automáticos. Vende por la web y por WhatsApp.</p>
+    <p class="ficha"><span data-i="lh_f1">Proyecto propio, en producción</span><span data-i="lh_f2">Desde junio de 2026</span></p>
+  </header>
+
+  <figure class="toma par">
+    <img src="img/luhome-guia-escritorio.webp" width="1600" height="817" loading="lazy" alt="Una guía para clientes en un computador, con el menú de la tienda y una tabla para llenar." data-i-alt="lh_alt1">
+    <img class="movil" src="img/luhome-guia-movil.webp" width="640" height="1129" loading="lazy" alt="La misma guía vista en un celular." data-i-alt="lh_alt2">
+    <figcaption data-i="lh_cap1">Una guía para clientes en computador y en celular. Capturas recortadas del sitio, 26 de diciembre de 2026.</figcaption>
+  </figure>
+
+  <div class="fila">
+    <h3 data-i="t_problema">Problema</h3>
+    <div class="texto">
+      <p data-i="lh_p1">Vender productos digitales a mano significa mirar si entró el pago, buscar el acceso, mandarlo por chat, recordar cuándo vence y contestar lo mismo a cada cliente, a cualquier hora. Una persona sola no da abasto, y un descuido cuesta dinero: se entrega algo que nadie pagó o se cobra algo que no llega.</p>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_construi">Qué construí</h3>
+    <div class="texto">
+      <ul>
+        <li data-i="lh_c1">La tienda completa: catálogo, pago en línea, entrega automática y panel de administración.</li>
+        <li data-i="lh_c2">Un bot de WhatsApp con IA que cotiza, vende y entrega dentro del chat, y le pasa la conversación a una persona cuando hace falta.</li>
+        <li data-i="lh_c3">Robots de navegador que hacen los pedidos y las renovaciones en sitios web de terceros, paso a paso, como los haría una persona.</li>
+        <li data-i="lh_c4">Una app Android para atender los chats desde el celular.</li>
+        <li data-i="lh_c5">Un servidor MCP que deja a un agente de IA consultar cómo va la operación. No mueve dinero ni les escribe a los clientes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_hecho">Cómo está hecho</h3>
+    <div>
+      <div class="diagrama" role="group" aria-label="Arquitectura de LuHome" data-i-aria="lh_dg">
+        <div class="col">
+          <p class="col-t" data-i="dg_entra">Entra</p>
+          <p class="caja"><b data-i="lh_g1t">Tienda web</b><span data-i="lh_g1">Next.js, React, TypeScript</span></p>
+          <p class="caja"><b>WhatsApp</b><span data-i="lh_g2">Bot en n8n con OpenAI</span></p>
+          <p class="caja"><b data-i="lh_g3t">Pasarela de pagos</b><span data-i="lh_g3">Avisa cada cobro</span></p>
+        </div>
+        <div class="flecha" aria-hidden="true"></div>
+        <div class="col">
+          <p class="col-t" data-i="dg_procesa">Se procesa</p>
+          <p class="caja fuerte"><b data-i="lh_g4t">Aplicación central</b><span data-i="lh_g4">Pedidos, precios, pagos y entrega</span></p>
+          <p class="caja"><b>PostgreSQL</b><span data-i="lh_g5">Supabase, 207 migraciones</span></p>
+          <p class="caja"><b data-i="lh_g6t">Cola y robots</b><span data-i="lh_g6">Node.js y Playwright</span></p>
+        </div>
+        <div class="flecha" aria-hidden="true"></div>
+        <div class="col">
+          <p class="col-t" data-i="dg_sale">Sale</p>
+          <p class="caja"><b data-i="lh_g7t">Entrega al cliente</b><span data-i="lh_g7">Por correo, web o chat</span></p>
+          <p class="caja"><b data-i="lh_g8t">Panel y app Android</b><span data-i="lh_g8">Para atender y revisar</span></p>
+          <p class="caja"><b data-i="lh_g9t">Avisos por Telegram</b><span data-i="lh_g9">Cuando algo necesita a una persona</span></p>
+        </div>
+        <p class="base" data-i="lh_g10">La aplicación corre en un servidor Linux que administro, con Docker y Cloudflare Tunnel. La base de datos se copia cada 6 horas.</p>
+      </div>
+      <div class="texto">
+        <p data-i="lh_h1">El modelo de IA conversa, pero no pone precios: el servidor los vuelve a leer de la lista vigente en cada pedido. Y si un robot no sabe si una compra salió, no la repite. La deja para que la revise una persona.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_evidencia">Evidencia</h3>
+    <div>
+      <table>
+        <tbody>
+          <tr><th scope="row" data-i="lh_n1">30.323</th><td data-i="lh_e1">pruebas automáticas en verde, en 911 archivos, en la corrida del 26 de diciembre de 2026</td></tr>
+          <tr><th scope="row" data-i="lh_n2">2.311</th><td data-i="lh_e2">commits desde el 11 de junio de 2026</td></tr>
+          <tr><th scope="row">207</th><td data-i="lh_e3">migraciones numeradas de la base de datos</td></tr>
+          <tr><th scope="row" data-i="lh_n4">17 sep 2026</th><td data-i="lh_e4">primera venta real por WhatsApp con la entrega hecha en el mismo chat</td></tr>
+        </tbody>
+      </table>
+      <figure class="toma">
+        <picture><source media="(max-width: 560px)" srcset="img/luhome-checkout-movil.webp" width="640" height="669"><img src="img/luhome-checkout-escritorio.webp" width="720" height="698" loading="lazy" style="max-width:720px" alt="Página de pago con el total del pedido, el correo del cliente y el botón para pagar en línea." data-i-alt="lh_alt3"></picture>
+        <figcaption data-i="lh_cap2">Página de pago, recortada. La captura llega hasta antes de pagar: no se creó ningún pedido.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="t_fallo">Un fallo y su arreglo</h3>
+    <div>
+      <div class="texto">
+        <p data-i="lh_x1">La gente escribe en WhatsApp por pedazos: «hola», «buenas», «cuánto vale». Al principio el bot contestaba cada pedazo por separado. Ahora espera un silencio corto, junta los mensajes y responde una vez, con un tope para quien no para de escribir.</p>
+        <p data-i="lh_x2">La espera empezó en 12 segundos. Medí las conversaciones y solo el 5,7 % de los mensajes llegaba entre 8 y 12,5 segundos después del anterior, así que la bajé a 8.</p>
+      </div>
+<pre tabindex="0"><code>export const VENTANA_DEBOUNCE_MS = 8_000;
+export const TECHO_DEBOUNCE_MS = 90_000;
+
+export function calcularProcesarAt(ahoraMs: number, primerMensajeMs: number): number {
+  return Math.min(ahoraMs + VENTANA_DEBOUNCE_MS, primerMensajeMs + TECHO_DEBOUNCE_MS);
+}</code></pre>
+    </div>
+  </div>
+</article>
+
+<section class="ancho otros" id="otros">
+  <h2 data-i="o_t">Otros trabajos</h2>
+
+  <div class="fila">
+    <h3 data-i="o1t">Bot de WhatsApp con IA</h3>
+    <div class="texto">
+      <p data-i="o1a">Es el vendedor de LuHome. Consulta catálogo, precios y pedidos con herramientas del servidor, arma el pedido y entrega por el chat. Cuando una persona toma la conversación, el bot se calla en ese chat para que no hablen los dos a la vez.</p>
+      <p class="con" data-i="o1b">n8n, OpenAI, WhatsApp Cloud API, PostgreSQL</p>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="o2t">Robots de navegador</h3>
+    <div class="texto">
+      <p data-i="o2a">Hacen en una página web lo que haría una persona. Trabajan con una cola. Si el sitio falla, esperan cada vez más antes de reintentar, de 5 segundos hasta 10 minutos, y un pedido que falla no frena a los que vienen detrás. Si los fallos se repiten, el robot se detiene y avisa.</p>
+      <p class="con" data-i="o2b">Playwright, Node.js, PM2</p>
+    </div>
+  </div>
+
+  <div class="fila">
+    <h3 data-i="o3t">Automatización para técnicos de campo</h3>
+    <div class="texto">
+      <p data-i="o3a">Nació de mi propio trabajo. El técnico manda la orden por Telegram; la IA la lee, el bot pregunta lo que falta y un robot la carga en el portal. Los formularios de seguridad los confirma siempre el técnico. Está en producción, se ofrece por suscripción y tiene 272 archivos de prueba.</p>
+      <p class="con" data-i="o3b">Python, Node.js, Playwright, API de Claude, Telegram</p>
+    </div>
+  </div>
+</section>
+
+<section class="ancho otros" id="como">
+  <h2 data-i="w_t">Cómo trabajo</h2>
+  <div class="fila">
+    <h3 data-i="w1t">Dirijo agentes de IA</h3>
+    <div class="texto"><p data-i="w1">Uso Claude Code. La mayor parte del código la escriben los agentes, no yo a mano. Mi parte es entender el problema, decidir qué se construye, partirlo en tareas y dar instrucciones precisas. En LuHome tengo 13 agentes con un oficio definido, como revisión, base de datos y despliegue.</p></div>
+  </div>
+  <div class="fila">
+    <h3 data-i="w2t">Reviso y pruebo</h3>
+    <div class="texto"><p data-i="w2">Que un agente diga que terminó no basta. Pido pruebas, miro el resultado funcionando y corrijo. Controles automáticos revisan el estilo y los tipos, y frenan un commit que lleve una clave.</p></div>
+  </div>
+  <div class="fila">
+    <h3 data-i="w3t">Despliego con vuelta atrás</h3>
+    <div class="texto"><p data-i="w3">Cada cambio delicado lleva copia previa y un camino escrito para deshacerlo. Las funciones nuevas suelen salir con un interruptor, para apagarlas sin volver a desplegar.</p></div>
+  </div>
+  <div class="fila">
+    <h3 data-i="w4t">Opero lo que construyo</h3>
+    <div class="texto"><p data-i="w4">Hay vigilancia, avisos y copias de seguridad. Cuando algo falla lo arreglo, y dejo escrito qué pasó y qué prueba evita que se repita.</p></div>
+  </div>
+  <div class="fila">
+    <h3 data-i="w5t">El código</h3>
+    <div class="texto"><p data-i="w5">Los repositorios son privados porque manejan pagos y datos de clientes. Código disponible en entrevista.</p></div>
+  </div>
+</section>
+
+<section class="ancho contacto" id="contacto">
+  <h2 data-i="c_t">Contacto</h2>
+  <p class="bajada" data-i="c1">Escríbeme en español o en inglés. Por escrito respondo en los dos.</p>
+  <dl>
+    <div><dt data-i="c_correo">Correo</dt><dd><a href="mailto:luisrori06@gmail.com">luisrori06@gmail.com</a></dd></div>
+    <div><dt>GitHub</dt><dd><a href="https://github.com/luisjo00" rel="noopener">github.com/luisjo00</a></dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer class="ancho pie">
+  <p data-i="pie">Las marcas que aparecen en las capturas son de sus dueños.</p>
+</footer>
+<script src="idioma.js"></script>
+</body>
+</html>
