@@ -10,7 +10,7 @@ const EN = {
   nav_como: 'How I work',
   nav_contacto: 'Contact',
   h1: 'I build software with AI agents, ship it, and answer for it when it breaks.',
-  intro1: 'Since 2021 I have worked in the field in telecommunications, installing and moving home services in Cúcuta, Colombia. I don’t have a computing degree. I learned to build software on my own, and today I run two products of mine: an app that says out loud the payments a shop receives, and an online store that charges and delivers by itself.',
+  intro1: 'I have worked in the field in telecommunications, from 2021 to 2023 and since 2024, installing and moving home services in Cúcuta, Colombia. I don’t have a computing degree. I learned to build software on my own, and today I run two products of mine: an app that says out loud the payments a shop receives, and an online store that charges and delivers by itself.',
   intro2: 'I’m looking for remote work in AI automation, web development, or technical support and operations. Full time, part time or contract.',
   d1t: 'Location', d1: 'Cúcuta, Colombia (UTC−5)',
   d2t: 'Spanish', d2: 'Native',
